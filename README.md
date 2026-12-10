@@ -886,10 +886,10 @@ I manually exercised the application through the dashboard to understand and ver
 
 ## Assessment Time
 
-- **Started:** [Actual date and time, IST]
-- **Finished:** [Actual date and time, IST]
-- **Total active working time:** [Actual hours and minutes, including AI-assisted work]
-- **Time-cap deviation:** [None, or actual additional time spent]
+- **Started:** 10-12-2026 10:00PM
+- **Finished:** 11-12-2026 02:30AM
+- **Total active working time:** 4.5HRS
+- **Time-cap deviation:** 1.5HRS
 
 ## Conclusion
 
