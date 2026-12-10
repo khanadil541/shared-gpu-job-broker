@@ -87,22 +87,10 @@ SQLite is the source of truth for simulation state, jobs, nodes, pending events,
 
 ### Installation and Startup
 
+```bash
 git clone https://github.com/khanadil541/shared-gpu-job-broker.git
 cd shared-gpu-job-broker
 
-python3 -m venv .venv
-source .venv/bin/activate
-
-python -m pip install -r requirements.txt
-
-npm --prefix frontend ci
-npm --prefix frontend run build
-
-python -m uvicorn broker.api:app
-
-From the project root:
-
-```bash
 python3 -m venv .venv
 source .venv/bin/activate
 
@@ -130,10 +118,6 @@ npm --prefix frontend run dev
 ```
 
 Vite proxies `/api` requests to the backend.
-
-Then follow the installation instructions above.
-
-The bundle preserves the source code and incremental Git commit history.
 
 ## Configuration
 
